@@ -1,0 +1,40 @@
+
+server:
+  host: 0.0.0.0
+  port: ${PORT}
+
+theme:
+  background-color: 240 8 9
+  primary-color: 43 90 65
+  contrast-multiplier: 1.1
+
+pages:
+  - name: Home
+    columns:
+      - size: small
+        widgets:
+          - type: calendar
+            first-day-of-week: monday
+
+          - type: clock
+            hour-format: 24h
+
+      - size: full
+        widgets:
+          - type: hacker-news
+
+          - type: reddit
+            subreddit: selfhosted
+
+          - type: rss
+            feeds:
+              - url: https://selfh.st/rss/
+                title: selfh.st
+
+      - size: small
+        widgets:
+          - type: releases
+            repositories:
+              - glanceapp/glance
+              - immich-app/immich
+              - syncthing/syncthing
